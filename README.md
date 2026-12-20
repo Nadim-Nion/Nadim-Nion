@@ -25,13 +25,18 @@ I am skilled in React, Redux Toolkit, RTK Query, Tailwind CSS, Shadcn, Ant Desig
 <img width="800" height="474" alt="Image" src="https://github.com/user-attachments/assets/f2b70cf7-285e-48e1-9118-ff14ea179fa0" />
 
 
-### **About Me**
-- 🌱 I’m currently learning MERN Stack Web Development 
-- 👯 I’m looking to collaborate on GitHub 
-- 💬 Ask me about Web Development 
-- 📫 How to reach me: Facebook, Instagram or LinkedIn 
-- 😄 Pronouns: He / Him 
-- ⚡ Fun fact: I may look introverted but I ain't 
+### 👨‍💻 About Me
+
+- 💻 I'm a Software Engineer (MERN/PERN).
+- 🚀 I build modern, responsive web applications using React, TypeScript, Node.js, and NestJS.
+- 🌱 I'm continuously improving my skills in backend engineering, system design, and modern web technologies.
+- 🔧 I enjoy working with REST APIs, databases, authentication, and scalable application architecture.
+- 🤝 I'm open to collaborating on interesting projects and contributing to open source.
+- 💬 Feel free to ask me about React, JavaScript, TypeScript, Node.js, NestJS, and web development.
+- 🧠 I'm also interested in Artificial Intelligence, Machine Learning, and how AI is transforming software engineering.
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/nadim-mahmud-nion-0546151a9/) or [GitHub](https://github.com/Nadim-Nion).
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I might look introverted, but I'm always curious about new ideas and love solving challenging problems.
 
 
 <a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
