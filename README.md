@@ -110,11 +110,33 @@ I am skilled in React, Redux Toolkit, RTK Query, Tailwind CSS, Shadcn, Ant Desig
 
 
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nadim-nion&show_icons=true&locale=en&layout=compact" alt="nadim-nion" /></p>
+## 📊 GitHub Statistics & Activity
+
+<p>
+  <img
+    align="left"
+    src="https://github-readme-stats.vercel.app/api/top-langs?username=nadim-nion&show_icons=true&locale=en&layout=compact"
+    alt="Most Used Languages"
+  />
+</p>
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=nadim-nion&show_icons=true&locale=en)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nadim-nion&" alt="nadim-nion" /></p>
+<p>
+  <img
+    align="center"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=nadim-nion&"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/409BA5/nadim-nion"
+    alt="GitHub Contribution Graph"
+    width="100%"
+  />
+</p>
 
 
 ### **Job Experience**  
