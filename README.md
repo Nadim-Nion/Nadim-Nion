@@ -130,14 +130,6 @@ I am skilled in React, Redux Toolkit, RTK Query, Tailwind CSS, Shadcn, Ant Desig
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/409BA5/nadim-nion"
-    alt="GitHub Contribution Graph"
-    width="100%"
-  />
-</p>
-
 
 ### **Job Experience**  
 
